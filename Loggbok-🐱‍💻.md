@@ -1,4 +1,4 @@
-Welcome to the webbserverprojekt wiki!
+🐱 Welcome to the webbserverprojekt wiki! 🐱
 
 ## 2018-01-11
 ### Bra

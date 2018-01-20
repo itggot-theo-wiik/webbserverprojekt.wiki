@@ -1,5 +1,6 @@
 Welcome to the webbserverprojekt wiki!
 
+# Mall
 ## 2018-x-x
 ### Bra
 text
@@ -10,16 +11,16 @@ text
 
 ## 2018-01-11
 ### Bra
-X
+Funderade på ide, och kom på att jag skulle göra en webbshop där man kan köpa Joe Danger merchandise. Började skapa grunderna för hemsidan med bootstrap, jag la till exempel till en header med bootstrap, samt formulär fält där man kan logga in och registrera sig. SQL koden fungerar också, och lösenorden krypteras.
 ### Mindre bra
-text
+Javascript koden fungerar inte för bootstrap. På grund av detta så fungerar inte headern i mobil versionen.
 ### Nästa gång
-text
+Ficksa JS koden.
 
 ## 2018-01-18
 ### Bra
-Gjorde en er diagram
+Gjorde ett er diagram med lucidchart.
 ### Mindre bra
 Första versionen blev ej så bra, så jag fick göra om.
 ### Nästa gång
-Skapa det viktigaste databaserna
+Skapa databaserna. Lägg till lite data i dem manuellt för att se om allt fungerar som det skall.

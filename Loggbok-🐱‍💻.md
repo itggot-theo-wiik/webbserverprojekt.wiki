@@ -16,6 +16,14 @@ Första versionen blev ej så bra, så jag fick göra om.
 ### Nästa gång
 Skapa databaserna. Lägg till lite data i dem manuellt för att se om allt fungerar som det skall.
 
+## 2018-01-20
+### Bra
+text
+### Mindre bra
+text
+### Nästa gång
+text
+
 # Mall
 ## 2018-x-x
 ### Bra

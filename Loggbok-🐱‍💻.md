@@ -18,11 +18,11 @@ Skapa databaserna. Lägg till lite data i dem manuellt för att se om allt funge
 
 ## 2018-01-20
 ### Bra
-text
+Fick gjort så att man kan visa alla saker man kan köpa i butiken, samt kolla på de olika sakerna individuellt, där man kan se mer så som i vilken färg och storlek dem finns i.
 ### Mindre bra
-text
+Just nu går man igenom varje vara som finns, så om man vill ha en med storlek X och färg Y så måste man leta reda på det själv. Det visar dock inte flera av samma vara om det skulle finnas det, så det kommer inte finnas två med samma storlek och färg, då det enbart skulle vara onödigt.
 ### Nästa gång
-text
+Göra så man kan se vilka märken ett "item har". Börja lite på att sortera, maybe.
 
 # Mall
 ## 2018-x-x

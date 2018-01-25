@@ -25,6 +25,15 @@ Just nu går man igenom varje vara som finns, så om man vill ha en med storlek 
 Göra så man kan se vilka märken ett "item har". Börja lite på att sortera, maybe.
 
 # Mall
+## 2018-01-25
+### Bra
+Gjorde ett web-sequence diagram för orders.
+### Mindre bra
+text
+### Nästa gång
+text
+
+# Mall
 ## 2018-x-x
 ### Bra
 text
